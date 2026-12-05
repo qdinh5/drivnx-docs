@@ -447,6 +447,8 @@ Assign one product/design owner and one engineering owner per reference. Each pr
 | M8 AI enablement | Provider abstraction, structured outputs, external provider, context preview, review, Ollama adapter | Atlan, Ollama |
 | M9 Hardening | Security baseline, export, representative datasets, E2E tests, user validation | — |
 
+*Note (2026-12-04): by the user's decision, M8 is AI on the Profile screen and no longer waits for M6 or M7: Explain finding and Explain column, shown but never saved, with the provider abstraction, context preview, Anthropic and Ollama. Draft description moves to the M6 spec, Suggest identifier and Suggest contract rule to M7, and the AI narrative and Suggest relationship follow M5. This replaces the 2026-11-17 note. See `.ai/knowledge/requirements/CFX-APP-ai-profiling.md` (draft) in drivnx-web.*
+
 *Note (2026-11-05): by the user's decision, M3 for CSV files comes before the rest of M2. Only correcting how a CSV is read moves forward, and XLSX, Parquet, the file browser, and Recent and Pinned tables follow. See `.ai/knowledge/requirements/CFX-APP-csv-profile.md` in drivnx-web.*
 
 ### Technical spikes
@@ -516,6 +518,8 @@ Use **synthetic datasets only** (e.g. clean retail data, duplicated IDs, mixed d
 | Profile caching | **Decided:** no cache. Each run saves its own observations, and values are computed on request ([ADR 0004](https://github.com/trisonlab/drivnx-web/blob/main/docs/adr/0004-profile-values-and-caching.md)) |
 | AI suggestion wording | "Suggestion" vs "Proposal" in the UI |
 | AI consent granularity | Workspace-level vs per-request approval |
+
+*Note (2026-11-17): proposed answers to the open AI decisions, pending acceptance: the external provider is Anthropic with a fixed model allow-list, and the local model is chosen by spike 4 ([ADR 0005](https://github.com/trisonlab/drivnx-web/blob/main/docs/adr/0005-ai-provider-and-models.md)); consent is a workspace-level opt-in with a preview on every request, and raw values are approved per request ([ADR 0006](https://github.com/trisonlab/drivnx-web/blob/main/docs/adr/0006-ai-consent-and-context-policy.md)); the UI says "Suggestion". The output contract is in [ADR 0007](https://github.com/trisonlab/drivnx-web/blob/main/docs/adr/0007-ai-output-contract.md).*
 
 ### Inconsistencies found across the source documents
 
