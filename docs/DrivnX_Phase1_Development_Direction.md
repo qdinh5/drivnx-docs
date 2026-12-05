@@ -519,7 +519,7 @@ Use **synthetic datasets only** (e.g. clean retail data, duplicated IDs, mixed d
 | AI suggestion wording | "Suggestion" vs "Proposal" in the UI |
 | AI consent granularity | Workspace-level vs per-request approval |
 
-*Note (2026-11-17): proposed answers to the open AI decisions, pending acceptance: the external provider is Anthropic with a fixed model allow-list, and the local model is chosen by spike 4 ([ADR 0005](https://github.com/trisonlab/drivnx-web/blob/main/docs/adr/0005-ai-provider-and-models.md)); consent is a workspace-level opt-in with a preview on every request, and raw values are approved per request ([ADR 0006](https://github.com/trisonlab/drivnx-web/blob/main/docs/adr/0006-ai-consent-and-context-policy.md)); the UI says "Suggestion". The output contract is in [ADR 0007](https://github.com/trisonlab/drivnx-web/blob/main/docs/adr/0007-ai-output-contract.md).*
+*Note (2026-11-17): proposed answers to the open AI decisions, pending acceptance: the external provider is Anthropic with a fixed model allow-list, and the local model is chosen by spike 4 ([ADR 0013](https://github.com/trisonlab/drivnx-web/blob/main/docs/adr/0013-ai-provider-and-models.md)); consent is a workspace-level opt-in with a preview on every request, and raw values are approved per request ([ADR 0014](https://github.com/trisonlab/drivnx-web/blob/main/docs/adr/0014-ai-consent-and-context-policy.md)); the UI says "Suggestion". The output contract is in [ADR 0015](https://github.com/trisonlab/drivnx-web/blob/main/docs/adr/0015-ai-output-contract.md).*
 
 ### Inconsistencies found across the source documents
 
